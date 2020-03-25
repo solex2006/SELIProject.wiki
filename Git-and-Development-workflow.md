@@ -1,3 +1,20 @@
+- [The development cycle](#The-development-cycle)
+  - [TO-DO](#TO-DO)
+  - [IN PROGRESS](#IN-PROGRESS)
+  - [CODE REVIEW](#CODE-REVIEW)
+    - [Functionality test](Functionality-test)
+    - [Pull Request](#Pull-Request)
+  - [Done](#done)
+    - [Bug and issue resolutions](#Bug-and-issue-resolutions)
+- [Git Structure](#Git-Structure)
+  - [Master branch](#Master-branch)
+  - [Develop branch](#Develop-branch)
+  - [Feature branches](#Feature-branches)
+  - [Release branch](#Release-branch)
+  - [Hot-fix branch](#Hot-fix-branch)
+- [Development Cycle and Gitflow](#Development-Cycle-and-Gitflow)
+******************
+
 _In this page, Bugs, Issues and Features will be called "item"._
 
 # The development cycle
