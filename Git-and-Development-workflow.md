@@ -2,10 +2,9 @@
   - [TO-DO](#TO-DO)
   - [IN PROGRESS](#IN-PROGRESS)
   - [CODE REVIEW](#CODE-REVIEW)
-    - [Functionality test](Functionality-test)
     - [Pull Request](#Pull-Request)
   - [Done](#done)
-    - [Bug and issue resolutions](#Bug-and-issue-resolutions)
+    - [Bug resolutions](#Bug-resolutions)
 - [Git Structure](#Git-Structure)
   - [Master branch](#Master-branch)
   - [Develop branch](#Develop-branch)
@@ -15,63 +14,60 @@
 - [Development Cycle and Gitflow](#Development-Cycle-and-Gitflow)
 ******************
 
-_In this page, Bugs, Issues and Features will be called "item"._
+_In this page, Bugs Features will be called "item"._
 
-# The development cycle
-The board kanban [DEVELOPMENT CYCLE](https://github.com/ecureuill/SELIProject/projects/9)
+# The development workflow
 
-## TO-DO
-Work that has not been started
+Watch the video
+[![Video of Development workflow](https://docs.google.com/drawings/d/e/2PACX-1vSkxPuDCby4U0nfHHXomJ1GTu73Gh6arj_soeUNS4RXg_LWmtSdPRzmz5gZj53pPTR33lAsIraoFSqd/pub?w=637&h=419)](https://drive.google.com/file/d/1EEZUgE5cb74sNgqyPMM__b3QXWlUIQKx/view?usp=sharing)
 
-## IN PROGRESS
+## Support kanban boards
+
+* [DEVELOPMENT CYCLE](https://github.com/solex2006/SELIProject/projects/9) for developers.
+* [FUNCTIONALITY TEST](https://github.com/solex2006/SELIProject/projects/10) for testers.
+* [PULL REQUEST CYCLE](https://github.com/solex2006/SELIProject/projects/11) for reviewers.
+
+## Work Status
+### TO-DO
+Work that has not been started.
+Labeled as ![#e99695](https://placehold.it/15/aaaaaa/000000?text=+) **2 - Ready**
+
+
+### IN PROGRESS
 Work that is actively being looked at by the team 
+Labeled as ![#e99695](https://placehold.it/15/aaaaaa/000000?text=+) **3 - Working**
 
-Developer should select one item from TO-DO list and move to CODING list to start work on it. When developer finished to code, should move the item to CODED list.
+Developer should select one item from [TO-DO list](https://github.com/solex2006/SELIProject/projects/9#column-8450588) and move to [CODING list](https://github.com/solex2006/SELIProject/projects/9#column-8450592) to start work on it. When developer finished to code, should move the item to [CODED list](https://github.com/solex2006/SELIProject/projects/9#column-8452345).
 
-## CODE REVIEW
-Work that is completed, but awaiting review.
+### CODE REVIEW
+Work that is completed, but awaiting review, is moved to [CODED list](https://github.com/solex2006/SELIProject/projects/9#column-8452345)
+Labeled as ![#008672](https://placehold.it/15/008672/000000?text=+) **need tester**.
 
-Use two kanban boards as support: [Functionality Test](https://github.com/ecureuill/SELIProject/projects/10) and [Pull Request Cycle](https://github.com/ecureuill/SELIProject/projects/11)
+Once a Functionality test starts, the status label changes to ![#e99695](https://placehold.it/15/aaaaaa/000000?text=+) **4 - In Review**.
 
-### Functionality test
-A tester should select one item from CODED list to start work on it. 
-Once the test is finished:
-* If the solution fixes the bugs/issues or meets the feature specification, moves the card to SUCCESSFUL.
-* if **does not**, moves the card to FAILED list, add a comment about the problem and remove from assigned.
+If test outcome is a failure, the label ![#e4e669](https://placehold.it/15/e4e669/000000?text=+) **failed** is added, otherwise the label ![#9af4a9](https://placehold.it/15/9af4a9/000000?text=+) **passed** is added. In both case, a comment is added to alert developer about the outcome.
 
-A comment is automatic posted to alert developer about the status. 
-
-### Pull Request
+#### Pull Request
 When the item pass in functionality test, the developer should open a Pull Request and ask for a revision. 
 
-It's important to reference the item in the pull request, using the "Linked Issues".
+It's important to reference the item in the pull request, using the [Linked Issues](https://help.github.com/en/enterprise/2.16/user/github/managing-your-work-on-github/closing-issues-using-keywords), so the items will be automatically closed when the pull request is merged.
 
-- New PR is automatically added to TO-DO list waiting for the reviewers
-- While PR is being revised, but doesn't receive the minimum quantity of approvals, it's moved to REVIEW IN PROGRESS
-- If PR receive a "Request changes", it's moved to REVIEW IN PROGRESS   
-If PR receive the minimum approval necessary to be accepted, it's moved to REVIEWER APPROVED list
-
-**Reviewer comments and requests **
+**Reviewer comments and requests**
 
 Reviewers can submit feedback in form of commentaries or explicitly request changes in code to approve the PR. 
-It's important that the developer watch the PR process to answer the feedback or start to work on the changes (move item back to CODING list). 
+It's important that the developer watch the PR process to answer the feedback or review requested changes.  
 
-## DONE
+### DONE
 Work that is completely finished and meets the team's definition of done.
 
 After the PR is approved, it should be merged and the item will be close automatically.
-The item will be moved to 
-MERGED
+The item will be moved to [MERGED list](https://github.com/solex2006/SELIProject/projects/9#column-8450595)
 
-###  Bugs and issue resolutions
-When a bug or issue is closed, it must be labelled with a resolution-specific label
+####  Bug resolutions
+When a is closed, it must be labelled with a resolution-specific label
 
-- ![#50d8b6](https://placehold.it/15/50d8b6/000000?text=+) [resolution-Fixed](https://github.com/ecureuill/SELIProject/labels/resolution-Fixed)
-- ![#50d8b6](https://placehold.it/15/50d8b6/000000?text=+) [resolution-Not Reproducible](https://github.com/ecureuill/SELIProject/labels/resolution-Not%20Reproducible)
-
-With team growing-up its urgent to establish a workflow to keep consistency and productivity. 
-
-The present workflow is based on GitFlow, where the use of dedicated branches for different environments (production and development) and support branches (topic-branch, hot-fix, next) allows the parallel development of new features and bugs/issues fixes without interfering with production environment. 
+- ![#50d8b6](https://placehold.it/15/50d8b6/000000?text=+) **resolution:Fixed**
+- ![#50d8b6](https://placehold.it/15/50d8b6/000000?text=+) **resolution:Not Reproducible**
 
 # Git Structure
 ### Master branch
@@ -97,7 +93,6 @@ git push -u origin develop
 ```
 
 ### Feature branches
-> feature/10
 
 * branch: [topic-branch] 
   * name convention: feature/[feature index] 
@@ -177,6 +172,3 @@ git branch -D hotfix/1.2.0
 ![Fluxogram of dev and next branches workflow](https://docs.google.com/drawings/d/e/2PACX-1vSLwq8r1UfY9iK2gYnVnZq6qA53a4frXZ2evZbeALeLCaWAEemEEF1f7shzfogtTjUl3nVZ4HWQQfFY/pub?w=1085&h=892)
 
 ![Fluxogram of development cycle workflow](https://docs.google.com/drawings/d/e/2PACX-1vTh7Zi-h6OiExDcdgeXKJN2oJTmjlDZb9khahPGTckFREdEDr0p8hTXOsiiTGz6YCnHH518Y37n5M7A/pub?w=959&h=972)
-
-
-
