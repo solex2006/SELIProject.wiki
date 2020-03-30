@@ -19,7 +19,7 @@ The [Feature Request template](https://github.com/ecureuill/SELIProject/blob/mas
 
 # Triage - Feature Request board
 
-To triage all feature requests, all items labeled as *Feature Request* wiLl be automatically assigned to [**Triage - Feature Requests** Project Board](https://github.com/ecureuill/SELIProject/projects/3)
+To triage all feature requests, all items labeled as *Feature Request* wiLl be automatically assigned to [**Triage - Feature Requests** Project Board](https://github.com/solex2006/SELIProject/projects/6)
 
 ## Workflow
 
@@ -35,8 +35,14 @@ Every request starts here.
 A member team will move the card to **IN DISCUSSION** when he starts to work on it. 
 
 - First level triage
-  - **Discard** if it's a *bug/issue*. Add one of the bug-specific labels ![#d73a4a](https://placehold.it/15/d73a4a/000000?text=+) [bug](https://github.com/ecureuill/SELIProject/labels/bug) ![#d73a4a](https://placehold.it/15/d73a4a/000000?text=+) [bug in next release](https://github.com/ecureuill/SELIProject/labels/bug%20in%20production) ![#d73a4a](https://placehold.it/15/d73a4a/000000?text=+) [issue](https://github.com/ecureuill/SELIProject/labels/issue). Remove label *Feature Request*. Remove from project board.
-  - **Discard** if it's a *question*. Add the label ![#d876e3](https://placehold.it/15/d876e3/000000?text=+) [question](https://github.com/ecureuill/SELIProject/labels/question). Remove label *Feature Request*. Remove from project board.
+  - **Discard** if it's a *bug/issue*. 
+    - Add the label ![#d73a4a](https://placehold.it/15/d73a4a/000000?text=+) **bug**
+    - Remove label **Feature Request** 
+    - Remove from project board.
+  - **Discard** if it's a *question*. 
+    - Add the label ![#bfdadc](https://placehold.it/15/bfdadc/000000?text=+) **question**. 
+    - Remove label *Feature Request*. 
+    - Remove from project board.
 
 - It's a good idea keep the analyse on the commentaries
   - Log history.
@@ -49,7 +55,7 @@ A member team will move the card to **IN DISCUSSION** when he starts to work on 
   - Does it complement major innovation themes in the pipeline?
   - How many user will it positively affect?
   - How hard is to build? Will it fit in with the current work load?
-  - is it a new feature or a enhancement? Add label  ![#a2eeef](https://placehold.it/15/a2eeef/000000?text=+) [enhancement](https://github.com/ecureuill/SELIProject/labels/enhancement)
+  - is it a new feature or a enhancement? Add label  ![#a2eeef](https://placehold.it/15/a2eeef/000000?text=+) **enhancement**
 
 - At the end of the analyse process
   - Closes the feature request if it's not approved
