@@ -182,14 +182,15 @@ Nearly created bugs goes here | Bugs in analyse by team | Bugs ready to fix  | B
 Every bug starts here. 
 
 ### IN ANALYZE
-A member team will move the card to **ANALYZING** when he starts to work on it. 
+A member team will move the card to **ANALYZING** when she/he starts to work on it. Must assign.
 
 ### READY
 Once the triage finishes, the card should be moved here to be made available to development team.  
+Remove assignment.
 
 ### CLOSED
 Bugs in this list have been rejected by triage. 
-
+Must assign.
 
 ****
 Sources
