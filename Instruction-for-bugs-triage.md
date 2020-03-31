@@ -1,3 +1,15 @@
+* [Triage instruction](#instruction)
+  * [Severity](#Severity)
+    * [Examples](#examples)
+    * [Some tips on finding the severity](#Some-tips-on-finding-the-severity)
+      * [Decide the impact](#Decide-the-impact)
+      * [Isolate the defect](#Isolate-the-defect)
+  * [Priority](#Priority)
+  * [Type of error](#type-of-error)
+* [Triage's kanban](#workflow)
+
+*****
+# Instruction 
 In triage, **must be defined:**
 - [ ] the environment of the defect adding one of the bellow labels
   -  ![#af472d](https://placehold.it/15/af472d/000000?text=+) **env:production** issues detected in master branch
@@ -20,7 +32,7 @@ In triage, **must be defined:**
   * ![#ffd22b](https://placehold.it/15/ffd22b/000000?text=+) **P4 - Low**
 - [ ] The [type of error](#type-of-error)
 - [ ] The [module](https://github.com/solex2006/SELIProject/wiki/Labels-used#modules) where it occur
-- [ ] [optionally] An issue, **should be closed**:
+- [ ] [optionally] Discard**:
   - if the behavior reported in the issue is actually correct.
     - Labelled as ![#50d8b6](https://placehold.it/15/50d8b6/000000?text=+) **resolution:by design**
   - if Triage feels that the issue is not impactful enough to spend time on. 
@@ -29,7 +41,10 @@ In triage, **must be defined:**
   - If an earlier issue is already tracking this behavior.  
     - Labelled as ![#50d8b6](https://placehold.it/15/50d8b6/000000?text=+) **resolution:Duplicated** 
     - Link to the other issue
-
+  - If it's a feature request or a question
+    - Labelled as ![#e99695](https://placehold.it/15/e99695/000000?text=+) **Feature request** or ![#bfdadc](https://placehold.it/15/bfdadc/000000?text=+) **question** 
+    - Remove label ![#d73a4a](https://placehold.it/15/d73a4a/000000?text=+) **bug**
+    - Remove from project board.
 ## Severity
 The classification of defect based on its impact on operation of product is called Severity.
 
@@ -156,6 +171,24 @@ May be fixed after the release / in the next release. This is the priority set a
 - ![#bfdadc](https://placehold.it/15/bfdadc/000000?text=+) **SYS** Any program which is not compatible with the Operating system, Hardware or the environment can lead to system related bugs
 
 Missing a type of error? Add it.
+
+# Workflow
+
+NEEDS TRIAGE | ANALYZING | READY | CLOSED
+|----------------|---------------|-----------|---------|
+Nearly created bugs goes here | Bugs in analyse by team | Bugs ready to fix  | Bugs closed by triage or fixed
+
+### NEEDS TO TRIAGE
+Every bug starts here. 
+
+### IN ANALYZE
+A member team will move the card to **ANALYZING** when he starts to work on it. 
+
+### READY
+Once the triage finishes, the card should be moved here to be made available to development team.  
+
+### CLOSED
+Bugs in this list have been rejected by triage. 
 
 
 ****
