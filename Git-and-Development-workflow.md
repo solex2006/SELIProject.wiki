@@ -32,6 +32,10 @@ Watch the video
 Work that has not been started.
 Labeled as ![#e99695](https://placehold.it/15/aaaaaa/000000?text=+) **2 - Ready**
 
+#### Work precedence
+Developers should use Priority to manage their work precedence. This tasks queue is strict. If an Immediate defect is still open, no work on Urgent (nor lower) defects should be started. In case a lower priority defect fix is required, its priority should be raised to meet this criteria.
+
+In case of two or more items with same priority, the higher severity has to be addressed first.
 
 ### IN PROGRESS
 Work that is actively being looked at by the team 
