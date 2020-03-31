@@ -6,15 +6,18 @@
 When a Feature Request is set to UP NEXT list in triage, the Specification Team should start work on it.
 
 ## Workflow
-1. Planning
-  - Assign the feature request to a Epic
-  - Create a [Feature Specification](https://github.com/ecureuill/SELIProject/issues/new?labels=feature+specification&template=REQUIREMENT_TEMPLATE.md&title=REQ_+SUBJECT) and add the label ![#e99695](https://placehold.it/15/aaaaaa/000000?text=+) [1 - Planning](https://github.com/ecureuill/SELIProject/labels/1%20-%20Planning)
-  - References the Feature Request in Feature Specification.
-  - Create as much [User Story](https://github.com/ecureuill/SELIProject/issues/new?labels=feature+story&template=STORY_TEMPLATE.MD&title=As+a+%5BSOME+ROLE%5D+I+want+to+%5BDO+SOMETHING%5D+So+that+I+%5BCAN+GET+SOME+BENEFIT%5D) as necessary and references in the Feature Specification
-  - [optional]  Design Notes may be created for the feature if the design isn’t trivial. References in the Feature Specification
-2. Ready
-When the feature specification finishes, it's ready to implement. 
-Changes the label from 1 - Planning to ![#e99695](https://placehold.it/15/aaaaaa/000000?text=+) [2 - Ready](https://github.com/ecureuill/SELIProject/labels/2%20-%20Ready)
+1. **PENDING FEATURE REQUEST** item awaiting for specification.
+1. **[FEATURE]** item working on 
+   1. Create a list with the "In progress" automation option for the feature request you are working  
+   1. Create the feature specifications documents as needed
+      1. [Feature Specification](https://github.com/solex2006/SELIProject/issues/new?labels=Feature+Specification%2C+1+-+Planning&template=REQUIREMENT_TEMPLATE.md&title=FEAT+%5BSUBJECT%5D) document
+      1. [User Story](https://github.com/solex2006/SELIProject/issues/new?labels=Feature+Story%2C+1+-+Planning&template=STORY_TEMPLATE.MD&title=As+a+%5BSOME+ROLE%5D+I+want+to+%5BDO+SOMETHING%5D+So+that+I+%5BCAN+GET+SOME+BENEFIT%5D) documents. Link the user story in the feature specification.
+      1. [optional] [Design Note](https://github.com/solex2006/SELIProject/issues/new?labels=Feature+Design+Notes%2C+1+-+Planning&template=DESIGN_NOTE_TEMPLATE.MD&title=Design+Notes+%5BSUBJECT%5D) documents. Link the design note in the feature specification.
+   1. Link the Feature Specification documentation to the Feature Request. Remove Feature Request from this project board. 
+   1. Add the feature specifications document to a existent Epic or create a new Epic
+      1. Milestone are created for each Epic
+      1. [optional] Create a [Epic Specification](https://github.com/solex2006/SELIProject/issues/new?labels=epic&template=EPIC_REQUEST_TEMPLATE.MD&title=EPIC+%5BSUBJECT%5D) document for a more detailed document (assign to the EPIC Milestone)
+1. **FEATURE READY** move here the features that the specification is finished and it's ready to develop.
 
 # Glossary
 :warning: The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED",  "MAY", and "OPTIONAL" in this document are to be interpreted as described in [RFC 2119/8174](http://www.rfc-editor.org/info/rfc8174).
