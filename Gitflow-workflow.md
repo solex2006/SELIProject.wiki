@@ -39,6 +39,7 @@ git push -u origin develop
 
 * branch: [topic-branch] 
   * name convention: feature/[feature index] 
+  * name convention: bugfix/[feature index] 
 * deploy: local
 * merge: dev
 
