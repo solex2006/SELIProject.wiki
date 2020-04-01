@@ -12,6 +12,18 @@
 Source: https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
 
 (Optional) Install: https://github.com/nvie/gitflow
+```git
+git flow init
+Branch name for production releases: [master]
+How to name your supporting branch prefixes?
+Feature branches? [feature/] 
+Bugfix branches? [bugfix/] 
+Release branches? [next] 
+Hotfix branches? [hotfix/] 
+Support branches? [support/] 
+Version tag prefix? [] 
+```
+[Cheatsheet fo git flow](https://danielkummer.github.io/git-flow-cheatsheet/index.html)
 
 ### Master branch
 * branch: master 
