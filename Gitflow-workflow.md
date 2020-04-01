@@ -38,8 +38,8 @@ git push -u origin develop
 ### Feature branches
 
 * branch: [topic-branch] 
-  * name convention: feature/[feature index] 
-  * name convention: bugfix/[feature index] 
+  * name convention: feature/[github issue index] 
+  * name convention: bugfix/[github issue index] 
 * deploy: local
 * merge: dev
 
