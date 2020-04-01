@@ -4,6 +4,7 @@
   - [Feature branches](#Feature-branches)
   - [Release branch](#Release-branch)
   - [Hot-fix branch](#Hot-fix-branch)
+- [Working with Fork](#Working-with-Fork)
 - [Development Cycle and Gitflow](#Development-Cycle-and-Gitflow)
 ******************
 
@@ -120,7 +121,11 @@ git merge hotfix/1.2.0
 git branch -D hotfix/1.2.0
 ```
 
-## Development Cycle and Gitflow
+# Working with Fork
+Follow [this steps](https://help.github.com/pt/github/collaborating-with-issues-and-pull-requests/syncing-a-fork
+) to configure a `git remote` to the forked repository and to sync the fork
+
+# Development Cycle and Gitflow
 
 
 ![fluxogram of master-branch workflow](https://docs.google.com/drawings/d/e/2PACX-1vRwExR7AMHwZXDN3DHJVi_OA6OBwyZElpQGayvZNjJ0fGfXQ-kP0mwjvgjNOYD0yiDi_i9bsFvM0lKg/pub?w=584&h=1033)
