@@ -54,6 +54,8 @@ The following labels are bug-specific:
 
 ## Severity
 
+https://medium.com/@sheribyrnehaber/prioritizing-accessibility-defects-for-remediation-7e56893a6f40
+
 ![#ff5c00](https://placehold.it/15/ff5c00/000000?text=+) **S0 - Critical defects**.
 
 Are those which results in the failure of the complete software system, of a critical subsystem so that no work or testing can be carried out after the occurrence of the defect. It also applies to data loss failures and with processes that leave inconsistent data stored on the database.
@@ -89,10 +91,9 @@ Do not result in failure but causes the system to show incorrect, incomplete, or
 ![#87f776](https://placehold.it/15/87f776/000000?text=+) **S3 - Trivial Defects**
 Are small errors that do not prevent or hinder functionality, typos, grammar mistakes, wrong terminology, general usability issues and styling.
   * Spelling Mistakes / Grammatical Mistakes.
-  * Alt Text for Images.
   * GUI image colours etc.
 ## Priority
-
+https://medium.com/@sheribyrnehaber/prioritizing-accessibility-defects-for-remediation-7e56893a6f40
 
 ![#700e01](https://placehold.it/15/700e01/000000?text=+) **P0 - Immediate**.
 Bugs that are mission critical to the core functionality of the application and for which there are no workarounds. These bugs absolutely must be fixed before the customer can release the app to the public.
