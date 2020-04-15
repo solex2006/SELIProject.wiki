@@ -1,5 +1,5 @@
 
-First you need to [Setup]() your environment and [select](https://github.com/solex2006/SELIProject/projects/10) a item to test. Verify what is the related branch to the selected item and checking out the branch in your local repository, by:
+First you need to [Setup](https://github.com/solex2006/SELIProject/wiki/Setup-Development-and-Test-environment) your environment and [select](https://github.com/solex2006/SELIProject/projects/10) a item to test. Verify what is the related branch to the selected item and checking out the branch in your local repository, by:
 
 ```
 $ git fetch
@@ -21,7 +21,7 @@ HEAD is now at 77dd450... When video has embedded captions don't enabled the opt
 
 Install any required module by running `meteor npm install`. 
 
-Then you are probably ready to run `meteor`. 
+Then you are probably ready to run `meteor --settings .deploy/settings.json`. 
 
 # Problems
 
