@@ -19,6 +19,10 @@ do so (now or later) by using -b with the checkout command again. Example:
 HEAD is now at 77dd450... When video has embedded captions don't enabled the option to upload one #21
 ```
 
-Install any required module `meteor npm install`
+Install any required module by running `meteor npm install`. 
 
-Then you are ready to run `meteor`
+Then you are probably ready to run `meteor`. 
+
+# Problems
+
+1 -
