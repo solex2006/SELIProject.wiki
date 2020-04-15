@@ -2,6 +2,8 @@
 
 [Setup the environment](https://github.com/solex2006/SELIProject/wiki/Setup-Development-and-Test-environment)
 
+[How to test](https://github.com/solex2006/SELIProject/wiki/Testing)
+
 ## Workflow
 
 [Gitflow workflow](https://github.com/solex2006/SELIProject/wiki/Gitflow-workflow)
