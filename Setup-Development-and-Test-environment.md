@@ -28,14 +28,28 @@ In MackOS ?
 **With https** `git clone https://github.com/solex2006/SELIProject.git`
 *****
 **2. Run the platform locally**
-* download [settings.json]()
+
 ```
 cd SELIProject/SELI-Platform/
+meteor npm install
 mkdir .deploy
 mv ~/home/user/Download/settings.json .deploy/
 meteor --settings .deploy/settings.json
 ```
-keep runing
+settings.json file
+```json
+{
+  "private": {
+    "SMTP_DOMAIN": "smtp.example.com",
+    "SMTP_PORT": "25",
+    "SMTP_USER" : "smtp.user@example.com",
+    "SMTP_USER_PASSWORD": ""
+  }
+}
+
+```
+
+:warning:  **keep running** the meteor service
 *****
 **3. Settings database**
 * Download [database dump]()
@@ -65,8 +79,6 @@ meteor:PRIMARY> show dbs
   meteor         0.002GB
 ```
 wipe default meteor database
-```
-```
 ```
 meteor:PRIMARY> use meteor
   switched to db meteor
