@@ -59,6 +59,8 @@ settings.json file
 *****
 **3. Settings database**
 * Download [database dump]()
+- [ ] Follows this steps in Debian 10
+https://linuxize.com/post/how-to-install-mongodb-on-debian-10/
 
 In another terminal
 
