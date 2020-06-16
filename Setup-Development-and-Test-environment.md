@@ -44,6 +44,12 @@ settings.json file
     "SMTP_PORT": "25",
     "SMTP_USER" : "smtp.user@example.com",
     "SMTP_USER_PASSWORD": ""
+  },
+  "public": {
+    "METABASE_DOMAIN": "https://metabase.example.com",
+    "METABASE_KEY": "******************************************************",
+    "BLOCKCHAIN_DOMAIN": "https://blockchain.example.com",
+    "USERKEY": "********************************"
   }
 }
 
