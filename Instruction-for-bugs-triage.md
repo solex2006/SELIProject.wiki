@@ -77,6 +77,8 @@ Critical defects
 * Browser incompatibility and Operating systems incompatibility issues (depending on the impact of the error and the statistical usage data).
 
 Major Defects
+* Accessibility faults
+* Cursor Set Focus and Tab flow on the Page.
 * Functionality incorrectly implemented (minor deviation from Requirements).
 * Performance Issues (if not specified by a Customer).
 * Mandatory validations for mandatory fields.
@@ -90,12 +92,10 @@ Minor Defects
 * Page titles missing.
 * Pages style different than Front End / Main Page style.
 * Default Value missing for the fields required.
-* Cursor Set Focus and Tab flow on the Page.
 * Missing images or text which does not hinders functionality.
 
 Trivial Defects
 * Spelling Mistakes / Grammatical Mistakes.
-* Alt Text for Images.
 * GUI image colours etc.
 
 The classification of impact of a defect is important for following reasons:
