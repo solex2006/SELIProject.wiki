@@ -31,7 +31,8 @@ In triage, **must be defined:**
   * ![#feb204](https://placehold.it/15/feb204/000000?text=+) **P3 - Normal**
   * ![#ffd22b](https://placehold.it/15/ffd22b/000000?text=+) **P4 - Low**
 - [ ] The [type of error](#type-of-error)
-- [ ] The [module](https://github.com/solex2006/SELIProject/wiki/Labels-used#modules) where it occur
+- [ ] [optionally] The module where it occur (select the label "modeule:")
+- [ ] [optionally] The user role (select the label "role:")
 - [ ] [optionally] Discard**:
   - if the behavior reported in the issue is actually correct.
     - Labelled as ![#50d8b6](https://placehold.it/15/50d8b6/000000?text=+) **resolution:by design**
